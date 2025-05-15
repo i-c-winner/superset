@@ -28,6 +28,8 @@ x-superset-volumes:
   - superset_home:/app/superset_home
 
 services:
+
+
   redis:
     image: redis:7
     container_name: superset_cache
@@ -50,11 +52,11 @@ services:
 
   superset:
     env_file:
-      - path: docker/.env # default
+      - path: docker/.env # default                                                                                                                                               
         required: true
       - path: docker/.env-local # optional override
         required: false
-    image: *superset-image
+    build: .
     container_name: superset_app
     command: ["/app/docker/docker-bootstrap.sh", "app-gunicorn"]
     user: "root"
@@ -69,7 +71,7 @@ services:
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
 
   superset-init:
-    image: *superset-image
+    build: .
     container_name: superset_init
     command: ["/app/docker/docker-init.sh"]
     env_file:
@@ -91,7 +93,7 @@ services:
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
 
   superset-worker:
-    image: *superset-image
+    build: .
     container_name: superset_worker
     command: ["/app/docker/docker-bootstrap.sh", "worker"]
     env_file:
@@ -115,7 +117,7 @@ services:
       SUPERSET_LOG_LEVEL: "${SUPERSET_LOG_LEVEL:-info}"
 
   superset-worker-beat:
-    image: *superset-image
+    build: .
     container_name: superset_worker_beat
     command: ["/app/docker/docker-bootstrap.sh", "beat"]
     env_file:
