@@ -30,9 +30,9 @@ export const myThemeAlgorithm: MappingAlgorithm = seedToken => {
     borderRadiusSM: supersetTheme.borderRadius,
     borderRadiusXS: supersetTheme.borderRadius,
 
-    colorBgContainer: 'supersetTheme.colors.primary.light4',
+    colorBgContainer: supersetTheme.colors.primary.light4,
     colorBgElevated: supersetTheme.colors.primary.base,
-    colorBgLayout: supersetTheme.colors.grayscale.light4,
+    colorBgLayout: supersetTheme.colors.grayscale.light6,
     colorBgMask: supersetTheme.colors.grayscale.light2,
     colorBgSpotlight: supersetTheme.colors.grayscale.dark1,
 
@@ -50,7 +50,7 @@ export const myThemeAlgorithm: MappingAlgorithm = seedToken => {
     colorErrorTextActive: supersetTheme.colors.error.dark1,
     colorErrorTextHover: supersetTheme.colors.error.base,
 
-    colorFill: supersetTheme.colors.grayscale.light4,
+    colorFill: supersetTheme.colors.grayscale.light6,
     colorFillSecondary: supersetTheme.colors.grayscale.light2,
     colorFillTertiary: supersetTheme.colors.grayscale.light3,
 
