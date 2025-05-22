@@ -14558,3 +14558,22 @@ msgstr "год"
 
 msgid "zoom area"
 msgstr ""
+
+msgid "List Groups"
+msgstr "Список групп"
+
+msgid "seconds ago"
+msgstr "секунд назад"
+
+msgid "Internal link"
+msgstr "Внешняя ссылка"
+
+msgid "External link"
+msgstr "Внутреняя ссылка"
+
+msgid "ago"
+msgstr "назад"
+
+msgid "Overview"
+msgstr "Обзор"
+
