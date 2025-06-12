@@ -1651,13 +1651,15 @@ TALISMAN_CONFIG = {
             "'self'",
             "https://api.mapbox.com",
             "https://events.mapbox.com",
+            " https://echarts.apache.org"
         ],
         "object-src": "'none'",
         "style-src": [
             "'self'",
             "'unsafe-inline'",
+            " https://echarts.apache.org"
         ],
-        "script-src": ["'self'", "'strict-dynamic'"],
+        "script-src": ["'self'", "'strict-dynamic'", " https://echarts.apache.org"],
     },
     "content_security_policy_nonce_in": ["script-src"],
     "force_https": False,
@@ -1682,13 +1684,15 @@ TALISMAN_DEV_CONFIG = {
             "'self'",
             "https://api.mapbox.com",
             "https://events.mapbox.com",
+            " https://echarts.apache.org"
         ],
         "object-src": "'none'",
         "style-src": [
             "'self'",
             "'unsafe-inline'",
+            " https://echarts.apache.org"
         ],
-        "script-src": ["'self'", "'unsafe-inline'", "'unsafe-eval'"],
+        "script-src": ["'self'", "'unsafe-inline'", "'unsafe-eval'", "https://echarts.apache.org"],
     },
     "content_security_policy_nonce_in": ["script-src"],
     "force_https": False,
