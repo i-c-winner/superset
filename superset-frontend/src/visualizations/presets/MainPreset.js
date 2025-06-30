@@ -22,6 +22,7 @@ import {
   Preset,
   VizType,
 } from '@superset-ui/core';
+import {PluginChartGantt} from '@superset-ui/plugin-chart-gantt';
 import CalendarChartPlugin from '@superset-ui/legacy-plugin-chart-calendar';
 import ChordChartPlugin from '@superset-ui/legacy-plugin-chart-chord';
 import CountryMapChartPlugin from '@superset-ui/legacy-plugin-chart-country-map';
@@ -97,6 +98,7 @@ export default class MainPreset extends Preset {
       name: 'Legacy charts',
       presets: [new DeckGLChartPreset()],
       plugins: [
+        new PluginChartGantt().configure({key: "plugin-chart-gantt"}),
         new BigNumberChartPlugin().configure({ key: VizType.BigNumber }),
         new BigNumberTotalChartPlugin().configure({
           key: VizType.BigNumberTotal,
