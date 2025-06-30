@@ -51,6 +51,7 @@ RUN /app/docker/frontend-mem-nag.sh
 
 WORKDIR /app/superset-frontend
 
+
 # Create necessary folders to avoid errors in subsequent steps
 RUN mkdir -p /app/superset/static/assets \
              /app/superset/translations
